@@ -40,6 +40,8 @@ The application runs discreetly in the system tray and provides:
 * .NET 8 SDK
 * Visual Studio 2022 (or later) with the following workloads:
   * WinUI application development
+* A ticket processing API service
+  * [Example Implementation Intended for Azure](https://github.com/clstrickland/Support-Hub-Server)
 
 ### Building from Source
 
